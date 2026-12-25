@@ -467,10 +467,10 @@
 
     // تفعيل التحويل التلقائي عند الكتابة في الخانات
     document.getElementById('nid').addEventListener('input', function() {
-      this.value = toEnglishDigits(this.value).replace(/[^\d]/g, '');
+      this.value = toEnglishDigits(this.value);
     });
     document.getElementById('pass').addEventListener('input', function() {
-      this.value = toEnglishDigits(this.value).replace(/[^\d]/g, '');
+      this.value = toEnglishDigits(this.value);
     });
 
     function showMessage(msg, isError) {
